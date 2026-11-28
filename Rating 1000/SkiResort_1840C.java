@@ -8,29 +8,28 @@ public class SkiResort_1840C{
             int n=sc.nextInt();
             int k=sc.nextInt();
             int q=sc.nextInt();
-            int[] arr=new int[n];
+            long ans=0;
+            long currentConsecutive=0; 
             for(int i=0;i<n;i++){
-                int x=sc.nextInt();
-                if(x>=k){
-                    arr[i]=1;
+                int temp=sc.nextInt();
+                if(temp<=q){
+                    currentConsecutive++;
                 } 
                 else{
-                    arr[i]=0;
+                    if(currentConsecutive>=k){
+                        long count=currentConsecutive-k+1;
+                        ans+=(count*(count+1))/2;
+                    }
+                    currentConsecutive=0;
                 }
             }
-            long cnt=0;
-            for(int i=0;i<n;i++){
-                for(int j=i;j<n;j++){
-                    int sum=0;
-                    for(int l=i;l<=j;l++){
-                        sum+=arr[l];
-                    }
-                    if(sum>=q){
-                        cnt++;
-                    }
-                }
+            if(currentConsecutive>=k){
+                long count=currentConsecutive-k+1;
+                ans+=(count*(count+1))/2;
             }
-            System.out.println(cnt);
+            
+            System.out.println(ans);
+            
         }
     }
 }
