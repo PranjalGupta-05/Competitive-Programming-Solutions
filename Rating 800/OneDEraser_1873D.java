@@ -10,16 +10,10 @@ public class OneDEraser_1873D {
             String s=sc.next();
             int count=0;
             for(int i=0;i<n;i++){
-                int temp=0;
-                while(temp<k){
-                    
-                    if(s.charAt(temp)=='B'){
-                        count++;
-                        break;
-                    }
-                    temp++;
+                if(s.charAt(i)=='B'){
+                    count++;
+                    i+=k-1;
                 }
-                i=i+k;
             }
             System.out.println(count);
         }
