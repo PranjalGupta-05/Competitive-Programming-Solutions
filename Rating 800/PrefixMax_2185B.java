@@ -13,5 +13,6 @@ public class PrefixMax_2185B {
             }
             System.out.println(maxi*n);
         }
+        sc.close();
     }
 }
