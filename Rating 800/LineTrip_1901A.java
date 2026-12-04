@@ -12,7 +12,7 @@ public class LineTrip_1901A {
                 arr[i]=sc.nextInt();
             }
             int maxFuel=arr[0]-0;
-            for(int i=1;i<n-1;i++){
+            for(int i=0;i<n-1;i++){
                 if(arr[i+1]-arr[i]>maxFuel){
                     maxFuel=arr[i+1]-arr[i];
                 }
