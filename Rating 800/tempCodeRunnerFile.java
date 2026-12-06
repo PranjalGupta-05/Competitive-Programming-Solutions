@@ -1,30 +1,19 @@
-import java.util.*;
-
-public class Journey_2051B{
-    public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
-        int t=sc.nextInt();
-        while(t-- >0){
-            long n=sc.nextLong();
-            int a=sc.nextInt();
-            int b=sc.nextInt();
-            int c=sc.nextInt();
-            long sum=(long)a+b+c;
-            long k=n/sum;
-            long rem=n%sum;
-            long days=k*3;
-            if(rem==0){
-                System.out.println(days);
+else if(y1==y2){
+                int area=Math.abs(x1-x2)*Math.abs(x3-x4);
+                System.out.println(area);
             }
-            else if(rem<=a){
-                System.out.println(days+1);
+            else if(y2==y3){
+                int area=Math.abs(x2-x3)*Math.abs(x1-x4);
+                System.out.println(area);
             }
-            else if(rem<=a+b){
-                System.out.println(days+2);
+            else if(y3==y4){
+                int area=Math.abs(x3-x4)*Math.abs(x1-x2);
+                System.out.println(area);
+            }
+            else if(y4==y1){
+                int area=Math.abs(x1-x4)*Math.abs(x2-x3);
+                System.out.println(area);
             }
             else{
-                System.out.println(days+3);
+                System.out.println(-1);
             }
-        }
-    }
-}
