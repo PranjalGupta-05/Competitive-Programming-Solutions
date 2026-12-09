@@ -9,17 +9,27 @@ public class LessorEqual_977C{
         for(int i=0;i<n;i++){
             arr[i]=sc.nextInt();
         }
-        Arrays.sort(arr);
-        int l=0,r=n-1;
-        while(l<r){
-            int mid=(l+r+1)/2;
-            if(arr[mid]<=k){
-                l=mid;
+        int l=1, r=1000000000;
+        int ans=-1;
+        while(l<=r){
+            int mid=l+(r-l)/2;
+            int cnt=0;
+            for(int i=0;i<n;i++){
+                if(arr[i]<=mid){
+                    cnt++;
+                }
             }
+            if (cnt==k){
+                ans=mid;
+                break;
+            } 
+            else if(cnt<k){
+                l=mid+1;
+            } 
             else{
                 r=mid-1;
             }
         }
-        System.out.println(l+1);
+        System.out.println(ans);
     }
 }
