@@ -6,7 +6,12 @@ public class The67thIntegerProblem_2218A {
         int t=sc.nextInt();
         while(t-- >0){
             int x=sc.nextInt();
-            System.out.println(x+1);
+            if(x==67){
+                System.out.println(67);
+            }
+            else{
+                System.out.println(x+1);
+            }
         }
     }
 }
