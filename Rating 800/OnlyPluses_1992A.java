@@ -12,17 +12,6 @@ public class OnlyPluses_1992A {
             int maxi=Math.max(a,Math.max(b,c));
             int mini=Math.min(a,Math.min(b,c));
             while(changeTimes>0){
-                // if(maxi==mini){
-                //     if(mini==a){
-                //         a++;
-                //     }
-                //     else if(mini==b){
-                //         b++;
-                //     }
-                //     else{
-                //         c++;
-                //     }
-                // }
                 if(mini==a){
                     a++;
                 }
