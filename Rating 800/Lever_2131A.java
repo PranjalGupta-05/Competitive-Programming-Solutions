@@ -14,9 +14,13 @@ public class Lever_2131A {
             for(int i=0;i<n;i++){
                 b[i]=sc.nextInt();
             }
-            Arrays.sort(a);
-            Arrays.sort(b);
-            System.out.println(a[n-1]-a[0] + b[n-1]-b[0]);
+            int iterations = 1;
+            for(int i=0;i<n;i++){
+                if(a[i]>b[i]){
+                    iterations+=(a[i]-b[i]);
+                }
+            }
+            System.out.println(iterations);
         }
     }
 }
