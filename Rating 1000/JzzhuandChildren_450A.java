@@ -5,17 +5,16 @@ public class JzzhuandChildren_450A {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         int m=sc.nextInt();
-        int[] a=new int[n];
-        for(int i=0;i<n;i++){
-            a[i]=sc.nextInt();
-        }
-        Arrays.sort(a);
-        long sum=0;
-        for(int i=0;i<m;i++){
-            if(a[i]<0){
-                sum+=a[i];
+        int maxRounds=0;
+        int lastChild=0;
+        for(int i=1;i<=n;i++){
+            int a=sc.nextInt();
+            int rounds=(a+m-1)/m;
+            if(rounds>=maxRounds){
+                maxRounds=rounds;
+                lastChild=i;
             }
         }
-        System.out.println(-sum);
+        System.out.println(lastChild);
     }
 }
