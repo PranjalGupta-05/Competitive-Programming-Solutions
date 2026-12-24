@@ -10,25 +10,30 @@ public class OneZeroOne_2259C {
             for(int i=0;i<n;i++){
                 a[i]=sc.nextInt();
             }
-            if(a[0]==-1){
-                a[0]=1;
-            }
-            if(a[n-1]==-1){
-                a[n-1]=1;
-            }
             int cnt=0;
             for(int i=0;i<n;i++){
                 if(a[i]==1){
                     cnt++;
                 }
-                if(a[i]==-1 && cnt>0){
-                    a[i]=0;
+                if(a[i]==-1 && cnt==0){
+                    a[i]=1;
+                    cnt++;
+                }
+            }
+            cnt=0;
+            for(int i=n-1;i>=0;i--){
+                if(a[i]==1){
+                    cnt++;
                 }
                 if(a[i]==-1 && cnt==0){
                     a[i]=1;
+                    cnt++; 
                 }
             }
             for(int i=0;i<n;i++){
+                if(a[i]==-1){
+                    a[i]=0;
+                }
                 System.out.print(a[i]+" ");
             }
             System.out.println();
