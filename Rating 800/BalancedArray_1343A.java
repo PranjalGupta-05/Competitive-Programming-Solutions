@@ -6,30 +6,22 @@ public class BalancedArray_1343A {
         int t=sc.nextInt();
         while(t-- >0){
             int n=sc.nextInt();
-            int sumEven=0;
-            int sumOdd=0;
-            for(int i=1;i<=n;i++){
-                if(i%2==0){
-                    sumEven+=i;
-                }
-                else{
-                    sumOdd+=i;
-                }
-            }
-            if(sumEven==sumOdd){
-                int[] a=new int[n];
-                System.out.println("YES");
+            StringBuilder sb=new StringBuilder();
+            if(n%4!=0){
+                sb.append("NO\n");
+            } 
+            else{
+                sb.append("YES\n");
+                int half=n/2;
                 for(int i=2;i<=n;i+=2){
-                 System.out.print(i+" ");   
+                    sb.append(i).append(" ");
                 }
                 for(int i=1;i<n-1;i+=2){
-                 System.out.print(i+" ");   
+                    sb.append(i).append(" ");
                 }
-                System.out.println(" ");
+                sb.append((n-1)+half).append("\n");
             }
-            else{
-                System.out.println("NO");
-            }
+            System.out.print(sb.toString());
         }
     }
 }
