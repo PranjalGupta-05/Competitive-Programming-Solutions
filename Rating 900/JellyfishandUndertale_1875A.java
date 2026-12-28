@@ -8,13 +8,12 @@ public class JellyfishandUndertale_1875A {
             int a=sc.nextInt();
             int b=sc.nextInt();
             int n=sc.nextInt();
-            // int[] arr=new int[n];
-            int ans=0;
+            long ans=b;
             for(int i=0;i<n;i++){
                 int x=sc.nextInt();
-                ans+=Math.min(x, a);
+                ans+=Math.min(x, a-1);
             }
-            System.out.println(ans+(b-1));
+            System.out.println(ans);
         }
     }
 }
