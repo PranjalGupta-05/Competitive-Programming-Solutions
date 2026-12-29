@@ -1,15 +1,6 @@
 import java.util.*;
 
 public class CaseoftheZerosandOnes_556A {
-    public static int helper(String s){
-        for(int i=0;i<s.length()-1;i++){
-            if(s.charAt(i)!=s.charAt(i+1)){
-                s=s.substring(0,i)+s.substring(i+2);
-                return helper(s);
-            }
-        }
-        return s.length();
-    }
     public static void main(String[] args) {
         //TLE
         // Scanner sc=new Scanner(System.in);
@@ -30,6 +21,11 @@ public class CaseoftheZerosandOnes_556A {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         String s=sc.next();
-        System.out.println(helper(s));
+        int zeros=0, ones=0;
+        for(int i=0;i<n;i++){
+            if(s.charAt(i)=='0') zeros++;
+            else ones++;
+        }
+        System.out.println(Math.abs(zeros-ones));
     }
 }
