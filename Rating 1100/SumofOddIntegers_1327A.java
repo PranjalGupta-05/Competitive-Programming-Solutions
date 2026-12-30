@@ -5,8 +5,8 @@ public class SumofOddIntegers_1327A{
         Scanner sc=new Scanner(System.in);
         int t=sc.nextInt();
         while(t-->0){
-            int n=sc.nextInt();
-            int k=sc.nextInt();
+            long n=sc.nextLong();
+            long k=sc.nextLong();
             if(n>=k*k && n%2==k%2){
                 System.out.println("YES");
             }
@@ -14,5 +14,6 @@ public class SumofOddIntegers_1327A{
                 System.out.println("NO");
             }
         }
+        sc.close();
     }
 }
