@@ -83,8 +83,9 @@ public class Taxi_158B{
         
         if(cntOf1>cntOf3){
             cntOf1-=cntOf3;
-        } else {
-            cntOf1=0; // FIX: all 1s are absorbed by 3s
+        } 
+        else {
+            cntOf1=0;
         }
         
         if(cntOf2%2==0){
@@ -97,10 +98,9 @@ public class Taxi_158B{
         }
         else if(cntOf2%2==1 && cntOf1<2){
             minimumTaxi+=cntOf2/2;
-            cntOf1=0; // FIX: the remaining 1s (either 1 or 0) are absorbed by the leftover 2
+            cntOf1=0;
             minimumTaxi++;
         }
-        
         minimumTaxi+=Math.ceil((double)cntOf1/4);
         System.out.println(minimumTaxi);
     }
