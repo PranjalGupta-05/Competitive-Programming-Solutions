@@ -12,8 +12,8 @@ public class DistinctSplit_1791D {
             int rightDistinctCount=0;   
             int leftDistinctCount=0;
             for(int i=0;i<n;i++){   
-                int idx = s.charAt(i) - 'a';
-                if (rightFreq[idx] == 0) {
+                int idx=s.charAt(i)-'a';
+                if(rightFreq[idx]==0){
                     rightDistinctCount++;
                 }
                 rightFreq[idx]++;
