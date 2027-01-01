@@ -9,17 +9,19 @@ public class T_Primes_230B {
         return true;
     }
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int n = scanner.nextInt();
+        Scanner scanner=new Scanner(System.in);
+        int n=scanner.nextInt();
+        StringBuilder sb=new StringBuilder();
         while(n-- >0){
             long num=scanner.nextLong();
             long root=Math.round(Math.sqrt(num));
             if(root*root==num && isPrime(root)){
-                System.out.println("YES");
+                sb.append("YES ");
             }
             else{
-                System.out.println("NO");
+                sb.append("NO ");
             }
         }
+        System.out.print(sb);
     }
 }
