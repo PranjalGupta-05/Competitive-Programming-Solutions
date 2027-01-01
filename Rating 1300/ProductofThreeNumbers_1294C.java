@@ -18,7 +18,7 @@ public class ProductofThreeNumbers_1294C {
                 for(int i=a+1;i<Math.sqrt(n);i++){
                     if(n%i==0 && i!=a){
                         b=i;
-                        c=n/b;
+                        n=n/b;
                         break;
                     }
                 }
