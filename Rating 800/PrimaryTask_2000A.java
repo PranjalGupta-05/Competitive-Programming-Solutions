@@ -10,8 +10,9 @@ public class PrimaryTask_2000A {
                 System.out.println("No");
             }
             else{
-                int num = Integer.parseInt(a.substring(2));
-                if(a.charAt(0)=='1' && a.charAt(1)=='0' && (num>2)){
+                String exp=a.substring(2);
+                int num=Integer.parseInt(exp);
+                if(a.charAt(0)=='1' && a.charAt(1)=='0' && exp.charAt(0)!='0' && num>=2){
                     System.out.println("Yes");
                 }
                 else{
